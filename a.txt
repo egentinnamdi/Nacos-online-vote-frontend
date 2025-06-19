@@ -1,0 +1,430 @@
+
+
+
+
+//   {
+//     "matriculation_no": "2023/253429",
+//     "password": "2023/253429",
+//     "name": "NNAMANI IFECHUKWU CHISOM",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/256732",
+//     "password": "2023/256732",
+//     "name": "NNAMANI IFEOMA MARY",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/256538",
+//     "password": "2023/256538",
+//     "name": "NNAMANI ONYINYECHI GIFT",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254444",
+//     "password": "2023/254444",
+//     "name": "NNAMDI COLLINS CHIDUBEM",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254446",
+//     "password": "2023/254446",
+//     "name": "NNOLI CHUKWUDI DONATUS",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/256577",
+//     "password": "2023/256577",
+//     "name": "NNOROM CHIAMAKA MARY",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/256550",
+//     "password": "2023/256550",
+//     "name": "NNOROM CHIDINMA FAVOUR",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253039",
+//     "password": "2023/253039",
+//     "name": "NNORUKA CHIDI PASCHAL",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/258292",
+//     "password": "2023/258292",
+//     "name": "NNOSIRI VICTOR OKECHUKWU",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257036",
+//     "password": "2023/257036",
+//     "name": "NWEKE VICTOR CHINEDU",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257248",
+//     "password": "2023/257248",
+//     "name": "NWOBODO PRAISE CHIOMA",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253421",
+//     "password": "2023/253421",
+//     "name": "NWODO MARTINS ONYEDIKA",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257249",
+//     "password": "2023/257249",
+//     "name": "NWOGBO GOODNEWS UGOCHUKWU",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253423",
+//     "password": "2023/253423",
+//     "name": "NWOKIKE SOMTOCHUKWU FRANCIS",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254729",
+//     "password": "2023/254729",
+//     "name": "NWOKOCHA CHUKWUDI PASCAL",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/258382",
+//     "password": "2023/258382",
+//     "name": "NWOKOLO PASCHAL OGHENEMINE",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/256561",
+//     "password": "2023/256561",
+//     "name": "NWOKEKE EBUBE JOSHUA",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/256552",
+//     "password": "2023/256552",
+//     "name": "NWOKEOMA CHINAZA DIVINE",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/258381",
+//     "password": "2023/258381",
+//     "name": "NWOKOLO CHISOM CHUKWUEMEKA",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254731",
+//     "password": "2023/254731",
+//     "name": "NWOKOLO MUNACHIMSO COLLINS",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257046",
+//     "password": "2023/257046",
+//     "name": "NWOSU EMMANUEL CHIGOZIE",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257245",
+//     "password": "2023/257245",
+//     "name": "NWOSU JANE IFEOMA",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/259120",
+//     "password": "2023/259120",
+//     "name": "NWOSU JOHNPAUL CHIDIEBERE",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/260926",
+//     "password": "2023/260926",
+//     "name": "NWOSU SOLOMON CHUKWUEMEKA",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257042",
+//     "password": "2023/257042",
+//     "name": "NWUBA EMMANUEL CHUKWUEBUKA",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253034",
+//     "password": "2023/253034",
+//     "name": "NWUBA GEORGE IFEANYI",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/258407",
+//     "password": "2023/258407",
+//     "name": "NWUBA SOMTOCHUKWU JOSEPH",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/260659",
+//     "password": "2023/260659",
+//     "name": "NWUBA UCHECHUKWU COLLINS",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253426",
+//     "password": "2023/253426",
+//     "name": "NWUDU CHIDERA BRUNO",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253429",
+//     "password": "2023/253429",
+//     "name": "NWUDU IFEOMA GLORY",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253279",
+//     "password": "2023/253279",
+//     "name": "NWUGO EBUBECHUKWU IFEANYI",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253287",
+//     "password": "2023/253287",
+//     "name": "NWULU CHINEDU PETER",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253449",
+//     "password": "2023/253449",
+//     "name": "NWUNYE DANIEL IFEANYI",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254466",
+//     "password": "2023/254466",
+//     "name": "NWUZOR CHISOM FAVOUR",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/258401",
+//     "password": "2023/258401",
+//     "name": "NWUZOR JEREMIAH NELSON",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254451",
+//     "password": "2023/254451",
+//     "name": "OBIALOR CHUKWUEBUKA KINGSLEY",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/258256",
+//     "password": "2023/258256",
+//     "name": "OBIANO IKECHUKWU CHIJIOKE",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254739",
+//     "password": "2023/254739",
+//     "name": "OBICHUKWU FRANKLIN IFEANYI",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257046",
+//     "password": "2023/257046",
+//     "name": "OBIEGBULEM EMMANUEL CHIDI",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254743",
+//     "password": "2023/254743",
+//     "name": "OBIEMEKA SOLOMON CHUKWUDI",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254464",
+//     "password": "2023/254464",
+//     "name": "OBINNA CHIGOZIE ISRAEL",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/260931",
+//     "password": "2023/260931",
+//     "name": "OBINNA CHUKWUNYELUM PRECIOUS",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/260925",
+//     "password": "2023/260925",
+//     "name": "OBINNA JAMES CHUKWUMA",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/256706",
+//     "password": "2023/256706",
+//     "name": "OBINNA SOLOMON IFEANYI",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253810",
+//     "password": "2023/253810",
+//     "name": "OBINNA VICTOR OLUCHUKWU",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253032",
+//     "password": "2023/253032",
+//     "name": "OBIOHA JAMES CHIGOZIE",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257038",
+//     "password": "2023/257038",
+//     "name": "OBIOHA VICTOR CHUKWUNYEREM",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257251",
+//     "password": "2023/257251",
+//     "name": "OBIORAH CHIDERA ANTHONY",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257045",
+//     "password": "2023/257045",
+//     "name": "OBODO PRECIOUS CHINAZA",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/259112",
+//     "password": "2023/259112",
+//     "name": "OBODOECHI GOODLUCK CHIMDI",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254744",
+//     "password": "2023/254744",
+//     "name": "OBODOZIE KINGSLEY UGOCHUKWU",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254469",
+//     "password": "2023/254469",
+//     "name": "OBUEKWE CHINEDU TOCHUKWU",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/258407",
+//     "password": "2023/258407",
+//     "name": "OBUMNEKE EMMANUEL OGOCHUKWU",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254445",
+//     "password": "2023/254445",
+//     "name": "OCHU CHIDERA EMMANUEL",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/256701",
+//     "password": "2023/256701",
+//     "name": "ODINKEMERE CHIDUBEM DAVID",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/259123",
+//     "password": "2023/259123",
+//     "name": "ODUM CHINAZA VICTOR",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254444",
+//     "password": "2023/254444",
+//     "name": "OGBONNA CHIGOZIE WISDOM",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257245",
+//     "password": "2023/257245",
+//     "name": "OGBONNA CHISOM VICTOR",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/259486",
+//     "password": "2023/259486",
+//     "name": "OGBUANYI JOSHUA CHIGOZIE",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253430",
+//     "password": "2023/253430",
+//     "name": "OGBUOKIRI BLESSED IFEANYI",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253452",
+//     "password": "2023/253452",
+//     "name": "OGECHUKWU ANTHONY VICTOR",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253291",
+//     "password": "2023/253291",
+//     "name": "OGECHUKWU EZINNE FAVOUR",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253043",
+//     "password": "2023/253043",
+//     "name": "OGENEKE VICTOR CHINEDU",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/257473",
+//     "password": "2023/257473",
+//     "name": "OGUEKWE GODSWILL CHIDIEBERE",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/256707",
+//     "password": "2023/256707",
+//     "name": "OGUEKWE SUNDAY CHINONSO",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253041",
+//     "password": "2023/253041",
+//     "name": "OGUGUA COLLINS CHINEDU",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253248",
+//     "password": "2023/253248",
+//     "name": "OGUGUA DIVINEFAVOUR CHINEDU",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/256702",
+//     "password": "2023/256702",
+//     "name": "OGUGUA WILLIAMS COVENANT",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/254734",
+//     "password": "2023/254734",
+//     "name": "OGUNRINDE DANIEL OLUWAFISAYO",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/253147",
+//     "password": "2023/253147",
+//     "name": "OGUNYEMI SUNDAY OLUWATOBILOBA",
+//     "set": "027"
+//   },
+//   {
+//     "matriculation_no": "2023/260659",
+//     "password": "2023/260659",
+//     "name": "OGWUKE KOSISOCHUKWU COLLINS",
+//     "set": "027"
+//   }
