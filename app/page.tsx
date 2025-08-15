@@ -48,7 +48,7 @@ export default function Page() {
             ))}
           </div>
         </div>
-        <div className="flex-grow space-y-5 pb-10">
+        <div className="flex-grow space-y-5 pb-5">
           {candidatesCat.map((item) => (
             <div key={item}>
               <h2 className="py-7 text-gray-700 px-2 capitalize font-bold text-2xl">
@@ -72,7 +72,7 @@ export default function Page() {
                     <div className="p-4 flex flex-col justify-between w-2/4">
                       <h3 className="font-semibold text-lg">Nnamdi Egenti</h3>
                       <p className="text-base text-gray-500">300 Level</p>
-                      <Link href={`/profile/Nnamdi Egenti`}>
+                      <Link href={`/candidate/Nnamdi Egenti`}>
                         <Button
                           variant="outline"
                           className="w-full  !text-base border border-nacos"
@@ -88,16 +88,6 @@ export default function Page() {
           ))}
         </div>
       </div>
-      <footer className="bg-gray-100 p-7">
-        <div className="container mx-auto text-center flex flex-col items-center gap-2">
-          <span className="text-sm  text-gray-500">
-            Made with ❤️ by The Office of the Director of Software
-          </span>
-          <span className="text-sm text-gray-500">
-            &copy; {new Date().getFullYear()} eNacos Vote. All rights reserved.
-          </span>
-        </div>
-      </footer>
     </>
   );
 }
